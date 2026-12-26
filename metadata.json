@@ -1,0 +1,6 @@
+{
+  "name": "SunoVault Studio",
+  "description": "Ứng dụng ghi âm bài hát Top 1 tự động từ Suno và lưu trữ trực tiếp vào kho lưu trữ cá nhân trên PC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
